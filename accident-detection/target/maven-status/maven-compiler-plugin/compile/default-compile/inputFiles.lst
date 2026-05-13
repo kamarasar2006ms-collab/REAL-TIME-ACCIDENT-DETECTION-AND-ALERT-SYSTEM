@@ -1,0 +1,16 @@
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\detection\HandCollisionDetector.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\model\DetectedEvent.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\network\AlertSender.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\util\Utils.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\network\AlertReceiver.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\processing\VideoProcessingTask.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\model\AccidentAlert.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\detection\HandDetector.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\ui\VideoAnalyzerPanel.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\model\RealTimeAccidentAlert.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\detection\ModelObjectDetector.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\detection\CollisionDetector.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\network\JsonAlertSender.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\ui\RealTimeDetectorPanel.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\ui\ReceiverApp.java
+E:\JAVAPROJECT\accident-detection\src\main\java\com\smartcity\processing\ClipExporter.java
